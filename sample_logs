@@ -1,0 +1,52 @@
+Dec 15 00:00:01 myvm CRON[2101]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 00:00:02 myvm CRON[2101]: pam_unix(cron:session): session closed for user root
+Dec 15 01:04:55 myvm sshd[4407]: Failed password for bob from 192.0.2.44 port 60121 ssh2
+Dec 15 01:13:49 myvm sshd[5709]: Failed password for invalid user ubuntu from 198.51.100.7 port 44238 ssh2
+Dec 15 01:29:57 myvm sshd[7428]: Failed password for alice from 192.0.2.44 port 53043 ssh2
+Dec 15 01:36:09 myvm sshd[9791]: Failed password for invalid user user from 192.0.2.44 port 43324 ssh2
+Dec 15 01:39:13 myvm sshd[9133]: Failed password for invalid user pi from 203.0.113.5 port 62295 ssh2
+Dec 15 02:44:54 myvm sshd[5278]: Failed password for alice from 192.0.2.150 port 56986 ssh2
+Dec 15 02:47:21 myvm sshd[5337]: Failed password for invalid user test from 203.0.113.99 port 55683 ssh2
+Dec 15 02:48:35 myvm sshd[6140]: Failed password for invalid user user from 203.0.113.5 port 51145 ssh2
+Dec 15 03:02:35 myvm sshd[3181]: Failed password for alice from 203.0.113.5 port 49489 ssh2
+Dec 15 03:05:36 myvm sshd[5919]: Failed password for invalid user oracle from 203.0.113.5 port 57209 ssh2
+Dec 15 03:09:14 myvm sshd[4822]: Failed password for invalid user user from 198.51.100.7 port 40395 ssh2
+Dec 15 03:16:18 myvm sshd[1067]: Failed password for bob from 198.51.100.7 port 44773 ssh2
+Dec 15 03:23:06 myvm sshd[9974]: Failed password for root from 203.0.113.5 port 63334 ssh2
+Dec 15 03:28:10 myvm sshd[2801]: Failed password for invalid user admin from 192.0.2.44 port 51142 ssh2
+Dec 15 06:25:03 myvm systemd-logind[612]: New session 14 of user alice.
+Dec 15 08:15:02 myvm sshd[6827]: Accepted password for alice from 192.0.2.10 port 47300 ssh2
+Dec 15 08:15:03 myvm sshd[6827]: pam_unix(sshd:session): session opened for user alice(uid=1000) by (uid=0)
+Dec 15 08:15:42 myvm sshd[6827]: pam_unix(sshd:session): session closed for user alice
+Dec 15 08:47:30 myvm sshd[9725]: Accepted password for alice from 192.0.2.10 port 57746 ssh2
+Dec 15 08:47:31 myvm sshd[9725]: pam_unix(sshd:session): session opened for user alice(uid=1000) by (uid=0)
+Dec 15 08:47:59 myvm sshd[9725]: pam_unix(sshd:session): session closed for user alice
+Dec 15 09:01:29 myvm sshd[6823]: Failed password for invalid user ubuntu from 198.51.100.7 port 45506 ssh2
+Dec 15 09:09:25 myvm sshd[1791]: Failed password for invalid user admin from 203.0.113.5 port 42373 ssh2
+Dec 15 09:09:59 myvm sshd[9011]: Failed password for root from 203.0.113.5 port 53818 ssh2
+Dec 15 09:29:37 myvm sshd[8424]: Failed password for alice from 203.0.113.5 port 51848 ssh2
+Dec 15 09:37:03 myvm sshd[9313]: Failed password for root from 203.0.113.5 port 47035 ssh2
+Dec 15 09:38:23 myvm sshd[8768]: Failed password for root from 203.0.113.99 port 44025 ssh2
+Dec 15 10:22:43 myvm sshd[7233]: Failed password for root from 198.51.100.7 port 47561 ssh2
+Dec 15 10:26:04 myvm sshd[4943]: Failed password for invalid user admin from 203.0.113.5 port 42972 ssh2
+Dec 15 10:35:17 myvm sshd[3243]: Failed password for invalid user oracle from 198.51.100.7 port 54107 ssh2
+Dec 15 10:58:55 myvm sshd[9134]: Failed password for root from 198.51.100.7 port 42640 ssh2
+Dec 15 12:00:01 myvm sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 15 12:00:02 myvm sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+Dec 15 13:05:12 myvm sshd[9236]: Accepted password for bob from 192.0.2.11 port 50802 ssh2
+Dec 15 13:05:13 myvm sshd[9236]: pam_unix(sshd:session): session opened for user bob(uid=1000) by (uid=0)
+Dec 15 13:05:52 myvm sshd[9236]: pam_unix(sshd:session): session closed for user bob
+Dec 15 14:18:38 myvm sshd[2199]: Failed password for invalid user test from 203.0.113.5 port 43868 ssh2
+Dec 15 14:29:30 myvm sshd[8927]: Failed password for root from 203.0.113.99 port 50218 ssh2
+Dec 15 14:37:51 myvm sshd[8474]: Failed password for invalid user oracle from 203.0.113.5 port 42253 ssh2
+Dec 15 14:40:25 myvm sshd[2019]: Failed password for root from 192.0.2.44 port 46245 ssh2
+Dec 15 14:44:42 myvm sshd[2064]: Failed password for invalid user oracle from 198.51.100.7 port 41988 ssh2
+Dec 15 17:40:55 myvm sshd[4654]: Accepted password for alice from 192.0.2.10 port 60094 ssh2
+Dec 15 17:40:56 myvm sshd[4654]: pam_unix(sshd:session): session opened for user alice(uid=1000) by (uid=0)
+Dec 15 17:40:59 myvm sshd[4654]: pam_unix(sshd:session): session closed for user alice
+Dec 15 22:01:13 myvm sshd[9654]: Failed password for root from 198.51.100.23 port 51853 ssh2
+Dec 15 22:58:01 myvm sshd[9652]: Failed password for invalid user pi from 198.51.100.23 port 49767 ssh2
+Dec 15 23:07:14 myvm sshd[2013]: Failed password for invalid user admin from 203.0.113.5 port 58910 ssh2
+Dec 15 23:19:35 myvm sshd[3961]: Failed password for invalid user postgres from 203.0.113.5 port 43376 ssh2
+Dec 15 23:36:20 myvm sshd[3056]: Failed password for invalid user user from 192.0.2.44 port 62626 ssh2
+Dec 15 23:43:52 myvm sshd[8301]: Failed password for invalid user postgres from 198.51.100.7 port 49325 ssh2
