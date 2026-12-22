@@ -1,3 +1,4 @@
+
 # CapStone_Project
 The final project of my CS50 coursework, consisting of SQL, Python and Linux
 
@@ -18,4 +19,15 @@ should come up with no errors
 then run python3 loader_sample.py 
 
 and log in Mariadb 
+
+
+real_auth.log
+
+<img width="1216" height="380" alt="Screenshot From 2026-12-22 12-07-51" src="https://github.com/user-attachments/assets/4cb4c8fa-271b-440d-b27c-e11b42782add" />
+
+
+loader_log
+
+<img width="1216" height="380" alt="Screenshot From 2026-12-22 12-07-51" src="https://github.com/user-attachments/assets/71fadcdd-df6f-46e9-8603-3c73b86418fd" />
+
 
